@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>سقف للمقاولات | هندسة الإتقان في الكويت</title>
+    <meta name="description" content="شركة سقف للمقاولات بالكويت - متخصصون في تراخيص البناء، المخططات الهندسية، وفحص التربة. باقة بيت العمر المتكاملة بأفضل الأسعار.">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+    
+    <style>
+        :root { --gold: #D4AF37; --gold-hover: #F1C40F; --black: #0A0A0A; --gray: #1A1A1A; }
+        * { box-sizing: border-box; }
+        body { margin: 0; padding: 0; font-family: 'Cairo', sans-serif; background-color: var(--black); color: white; scroll-behavior: smooth; overflow-x: hidden; }
+        
+        /* الهيدر */
+        header { position: fixed; width: 100%; padding: 15px 0; background: rgba(0,0,0,0.95); display: flex; justify-content: center; align-items: center; z-index: 1000; border-bottom: 2px solid var(--gold); backdrop-filter: blur(5px); }
+        .logo { font-size: 22px; font-weight: 900; color: var(--gold); letter-spacing: 1px; }
+        
+        /* الواجهة الرئيسية */
+        .hero { 
+            height: 100vh; 
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), 
+                        url('https://images.unsplash.com/photo-1541888946425-d81bb19240f5?q=80&w=1470&auto=format&fit=crop'); 
+            background-size: cover; 
+            background-position: center; 
+            display: flex; 
+            flex-direction: column; 
+            justify-content: center; 
+            align-items: center; 
+            text-align: center; 
+            padding: 0 20px; 
+        }
+        
+        /* تم تحديث الصورة أعلاه بصورة عالية الجودة خاصة بالبناء لضمان عمل الرابط */
+
+        .hero h1 { font-size: clamp(2.5rem, 8vw, 4rem); color: var(--gold); margin-bottom: 15px; text-shadow: 2px 2px 20px rgba(0,0,0,0.8); animation: fadeInDown 1s ease; }
+        .hero p { font-size: clamp(1.1rem, 3vw, 1.5rem); margin-bottom: 35px; max-width: 700px; text-shadow: 1px 1px 10px rgba(0,0,0,0.8); }
+        
+        .cta-btn { 
+            background: var(--gold); color: black; padding: 18px 45px; 
+            text-decoration: none; font-weight: 900; border-radius: 50px; 
+            transition: 0.4s; border: 2px solid var(--gold); display: inline-block;
+        }
+        .cta-btn:hover { background: transparent; color: var(--gold); transform: translateY(-3px); box-shadow: 0 10px 20px rgba(212, 175, 55, 0.3); }
+
+        /* شريط العرض */
+        .promo { background: var(--gold); color: black; padding: 25px; text-align: center; font-size: clamp(1.3rem, 4vw, 1.8rem); font-weight: 900; position: relative; z-index: 10; box-shadow: 0 4px 15px rgba(0,0,0,0.3); }
+        
+        /* قسم المميزات السريع */
+        .features-bar { background: var(--gray); display: flex; justify-content: space-around; padding: 30px 10%; flex-wrap: wrap; gap: 20px; border-bottom: 1px solid #333; }
+        .feature-item { text-align: center; }
+        .feature-item span { display: block; color: var(--gold); font-size: 1.5rem; font-weight: bold; }
+        
+        /* قسم الخدمات */
+        .services { padding: 80px 8%; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 25px; }
+        .card { background: #111; padding: 35px 25px; border-radius: 15px; border: 1px solid #222; transition: 0.4s ease; text-align: right; position: relative; overflow: hidden; }
+        .card::before { content: ''; position: absolute; top: 0; right: 0; width: 5px; height: 0; background: var(--gold); transition: 0.4s; }
+        .card:hover { border-color: var(--gold); transform: translateY(-10px); background: #161616; }
+        .card:hover::before { height: 100%; }
+        .card h3 { color: var(--gold); margin-bottom: 15px; font-size: 1.4rem; font-weight: 700; }
+        .card p { color: #ccc; line-height: 1.6; font-size: 1rem; }
+        
+        /* زر الواتساب */
+        .wa-float { position: fixed; bottom: 30px; left: 30px; background: #25d366; color: white; padding: 15px 25px; border-radius: 50px; text-decoration: none; font-weight: bold; box-shadow: 0 10px 30px rgba(0,0,0,0.5); z-index: 2000; display: flex; align-items: center; gap: 10px; transition: 0.3s; }
+        .wa-float:hover { transform: scale(1.1); background: #1da851; }
+
+        footer { text-align: center; padding: 40px; background: #050505; color: #777; font-size: 0.9rem; border-top: 1px solid #222; }
+
+        @keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+
+    <header><div class="logo">سقف للمقاولات | SAQAF</div></header>
+    
+    <section class="hero">
+        <h1>هندسة الإتقان</h1>
+        <p>من المخطط وحتى استلام المفتاح.. نجسّد أحلامكم المعمارية في الكويت بأعلى معايير الجودة العالمية.</p>
+        <a href="https://wa.me/96567000025" class="cta-btn">اطلب استشارة مجانية الآن</a>
+    </section>
+
+    <div class="promo">✨ باقة "بيت العمر" المتكاملة بـ 1050 د.ك فقط ✨</div>
+
+    <section class="features-bar">
+        <div class="feature-item"><span>+15</span> سنة خبرة</div>
+        <div class="feature-item"><span>100%</span> جودة معتمدة</div>
+        <div class="feature-item"><span>دقة</span> في المواعيد</div>
+    </section>
+
+    <section class="services">
+        <div class="card"><h3>المخططات الهندسية</h3><p>تصاميم معمارية وإنشائية مبتكرة تستغل كل شبر في قسيمتك بذكاء.</p></div>
+        <div class="card"><h3>فحص التربة</h3><p>دراسة مختبرية دقيقة لتربة الأرض لضمان ثبات وسلامة البنيان للأبد.</p></div>
+        <div class="card"><h3>التراخيص الحكومية</h3><p>نريحك من عناء المراجعات؛ نصدر رخصة البناء وكتاب التيار الكهربائي بسرعة.</p></div>
+        <div class="card"><h3>التصميم الداخلي 3D</h3><p>شاهد بيتك قبل بناءه؛ نقدم توزيع أثاث ومعاينة ثلاثية الأبعاد للكتلة.</p></div>
+        <div class="card"><h3>المخطط المساحي</h3><p>اعتماد وتوثيق المخططات المساحية الرسمية لدى الجهات المختصة.</p></div>
+        <div class="card"><h3>تمديدات الصحي</h3><p>تخطيط هندسي متكامل لأطقم الصحي والتمديدات لضمان كفاءة التشغيل.</p></div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 شركة سقف للمقاولات - دولة الكويت</p>
+        <p style="font-size: 0.7rem; margin-top: 10px;">جميع الحقوق محفوظة</p>
+    </footer>
+
+    <a href="https://wa.me/96567000025" class="wa-float">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WA" width="25">
+        <span>تحدث مع مهندسنا</span>
+    </a>
+
+</body>
+</html>
